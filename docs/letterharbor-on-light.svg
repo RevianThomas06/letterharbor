@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="LetterHarbor logo">
+ <rect x="3" y="3" width="90" height="90" rx="24" fill="#e2eef1"/>
+ <path d="M19 67V41a29 29 0 0 1 58 0v26" fill="none" stroke="#175c6d" stroke-width="6" stroke-linecap="round"/>
+ <rect x="25" y="37" width="46" height="29" rx="5" fill="#db9862" stroke="#175c6d" stroke-width="3"/>
+ <path d="m27 40 21 16 21-16M18 76q15-6 30 0t30 0" fill="none" stroke="#175c6d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

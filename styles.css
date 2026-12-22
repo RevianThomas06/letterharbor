@@ -1,11 +1,11 @@
 :root{
-  --paper:#f6f4eb;
-  --ink:#282d24;
-  --muted:#5a665b;
-  --card:#fffef9;
-  --line:#dfdfd4;
-  --accent:#355f4c;
-  --tint:#e5ece0;
+  --paper:#edf3f5;
+  --ink:#1b3039;
+  --muted:#4e6671;
+  --card:#fbfdff;
+  --line:#cfdee2;
+  --accent:#1c6675;
+  --tint:#dceef1;
   --reverse:#fff;
 }
 *{box-sizing:border-box}
@@ -95,3 +95,6 @@ footer{margin-top:42px;border-top:1px solid var(--line);padding:22px 0 36px}
 textarea,blockquote{font:19px/1.55 Georgia,serif}
 blockquote{white-space:pre-wrap;margin:24px 0 0}
 h1{font-family:Georgia,serif;font-weight:500}
+
+/* LetterHarbor mark is distinct from company branding. */
+.brand{white-space:nowrap}

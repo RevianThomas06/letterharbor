@@ -1,53 +1,43 @@
-# UnsaidAI
+# LetterHarbor · Portfolio simulation
 
 [Open the runnable demo guide](../README.md)
 
-> This case study describes the original portfolio work. The accompanying code is a new implementation with fictional data. The images below are the original illustrative designs.
+**Make conditional message states understandable without any real delivery.**
 
-**A private message with a clear delivery rule**
+This is an independent portfolio prototype using fictional text and a simulated clock; it represents neither a live company service nor an actual message delivery product.
 
-I worked on the letter editor, check-in flow and delivery conditions as a founding software engineer. I also created interface copy and visual assets to help people understand the consequences of saving or scheduling a message.
+## The problem
 
-UI/UX · Software engineering · Digital assets
-
-## How can someone prepare a private message for delivery if they stop checking in?
-
-Designing personal messages around a scheduled check-in.
+A user exploring a delayed-message concept needs to know who the draft addresses, when a check-in is due and what happens if the deadline passes. An ambiguous state can create unnecessary worry. The demo makes every transition explicit.
 
 ## Project tour
 
-Illustrative screens with sample data.
-
 ### Compose a letter
 
-The fictional author writes a personal letter to Mira. The recipient and the draft state remain visible while the message is being edited.
+The fictional author edits a letter to Mira. Saving the draft updates the preview and turns scheduling off.
 
-[![Compose a letter](unsaidai.jpg)](unsaidai.jpg)
+[![Compose a letter](letterharbor-compose.jpg)](letterharbor-compose.jpg)
 
 ### Set a check-in
 
-A weekly check-in is shown alongside its time and the letter it controls. The example lets the writer see which scheduled action matters.
+A weekly check-in is displayed alongside the fictional date, scheduled day and 48-hour grace interval. Changing the day pauses the schedule.
 
-[![Set a check-in](unsaidai-set-a-check-in.jpg)](unsaidai-set-a-check-in.jpg)
+[![Set a check-in](letterharbor-check-in.jpg)](letterharbor-check-in.jpg)
 
 ### Review delivery
 
-This concept separates a completed check-in, a missed check-in and the point at which a letter could become eligible for delivery.
+The simulation steps through Scheduled, Grace period and Ready for review. A check-in resets the deadline. Pause returns to Draft. The Ready for review label is not a send instruction; no mail or message is delivered.
 
-[![Review delivery](unsaidai-review-delivery.jpg)](unsaidai-review-delivery.jpg)
+[![Review delivery](letterharbor-review.jpg)](letterharbor-review.jpg)
 
-## Making a sensitive action understandable
+## Workflow and architecture
 
-As a founding software engineer at UnsaidAI, I worked on a product for people who want to prepare a message for a loved one and control what happens if they stop checking in. The design challenge is helping someone understand a future action while they are focused on the words they want to write.
+The deterministic JavaScript model owns time, schedule and message state. The application renders model updates through escaped interface helpers. The responsive browser UI is the only execution environment: no persistence, no network calls, no sender or recipient contact. Reset clears simulated state.
 
-## My contribution
+## Why use this demo?
 
-I contributed to message creation, the check-in experience and the conditions for delivery. I also worked on the interface, product copy and visual assets. The wording matters here. A writer needs to distinguish a saved draft from a message that could eventually leave their account.
+It gives a repeatable, low-risk way to assess whether users understand the difference between a draft, an active schedule, a missed deadline and review eligibility. The state transitions can be tested with a fixed clock rather than waiting for an actual week.
 
-## Following one example
+## Future scope and limitations
 
-The illustrated writer first chooses a recipient, saves a letter and then reviews a weekly schedule. The last screen places the possible outcomes together. It explains what a successful check-in does, what a missed check-in starts and when delivery could become possible. The schedule and waiting period demonstrate the idea with fictional details.
-
-## What I would evaluate
-
-I would ask a first-time user to explain who receives the letter, what keeps it on hold and how to change the decision. If they need to send a message to discover those answers, the interface needs clearer feedback. The gallery recreates the workflow without exposing any real correspondence.
+This is not a production messenger. Secure account access, consent, encrypted persistence, reliable scheduling, independent review, revocation and actual delivery are outside scope. User evaluation could assess whether recipients and deadlines are clear, whether people can find Pause and whether the label Ready for review is correctly understood.
